@@ -1,0 +1,3 @@
+# Keeps the life ledger (a repo record, not a page) off the published site.
+exclude:
+  - life
